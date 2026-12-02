@@ -11,8 +11,8 @@ GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
 EMBEDDING_MODEL_NAME = os.getenv("EMBEDDING_MODEL_NAME", "all-MiniLM-L6-v2")
 
 # Where the FAISS index + job metadata get persisted after ingest.py runs
-INDEX_DIR = os.getenv("INDEX_DIR", "backend/data/index")
-JOBS_FILE = os.getenv("JOBS_FILE", "backend/data/jobs.json")
+INDEX_DIR = os.getenv("INDEX_DIR", "data/index")
+JOBS_FILE = os.getenv("JOBS_FILE", "data/jobs.json")
 
 # How many candidates the vector search pulls before the LLM re-ranks them
 RETRIEVAL_TOP_K = int(os.getenv("RETRIEVAL_TOP_K", 15))
