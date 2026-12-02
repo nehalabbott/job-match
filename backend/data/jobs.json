@@ -1,0 +1,162 @@
+[
+  {
+    "id": "j001",
+    "title": "Backend Engineer Intern",
+    "company": "FinFlow",
+    "location": "Remote",
+    "tags": ["python", "fastapi", "postgresql", "backend"],
+    "description": "Build and maintain REST APIs for a payments reconciliation platform. Work with FastAPI, PostgreSQL and Docker. Experience with webhook-driven, event-based systems is a plus."
+  },
+  {
+    "id": "j002",
+    "title": "Machine Learning Engineer Intern",
+    "company": "Vectra AI",
+    "location": "Bengaluru",
+    "tags": ["ml", "python", "embeddings", "search"],
+    "description": "Work on semantic search and retrieval systems powering our product search. You'll build embedding pipelines, evaluate retrieval quality, and ship ranking improvements to production."
+  },
+  {
+    "id": "j003",
+    "title": "LLM Applications Engineer",
+    "company": "Elip",
+    "location": "Gurugram / Remote",
+    "tags": ["llm", "agents", "python", "rag"],
+    "description": "Build LLM-powered agents that use tools and remember context across conversations. Implement retrieval-augmented generation over a constantly changing document index, and build evaluation harnesses to track output quality."
+  },
+  {
+    "id": "j004",
+    "title": "Frontend Engineer Intern",
+    "company": "PixelWorks",
+    "location": "Remote",
+    "tags": ["react", "frontend", "typescript"],
+    "description": "Build responsive, accessible interfaces in React and TypeScript for a design collaboration tool. No backend experience required."
+  },
+  {
+    "id": "j005",
+    "title": "Data Engineer Intern",
+    "company": "Ledgerly",
+    "location": "Chennai",
+    "tags": ["sql", "etl", "python", "data"],
+    "description": "Build ETL pipelines moving transactional data between systems. SQL fluency and some Python scripting experience required. Exposure to dbt or Airflow is a plus."
+  },
+  {
+    "id": "j006",
+    "title": "Platform Engineer Intern",
+    "company": "ScaleOps",
+    "location": "Bengaluru",
+    "tags": ["kubernetes", "docker", "devops", "backend"],
+    "description": "Operate and improve our Kubernetes-based deployment platform. Experience with Docker, CI/CD pipelines and basic cloud infrastructure is expected."
+  },
+  {
+    "id": "j007",
+    "title": "Applied AI Engineer",
+    "company": "Hirewise",
+    "location": "Remote",
+    "tags": ["llm", "recommendation", "ranking", "python"],
+    "description": "Build the matching engine that connects job seekers to roles using retrieval, ranking and personalization. You'll own the embedding pipeline, the re-ranking model, and the evaluation loop that measures match quality."
+  },
+  {
+    "id": "j008",
+    "title": "Mobile Engineer Intern (Android)",
+    "company": "Nimbus",
+    "location": "Hyderabad",
+    "tags": ["android", "kotlin", "mobile"],
+    "description": "Build and ship features for our Android app in Kotlin. Prior Play Store app experience preferred."
+  },
+  {
+    "id": "j009",
+    "title": "NLP Research Intern",
+    "company": "Lexica Labs",
+    "location": "Remote",
+    "tags": ["nlp", "research", "ml", "python"],
+    "description": "Run experiments on retrieval and re-ranking for a large, constantly updated text corpus. Strong Python and comfort reading ML papers required."
+  },
+  {
+    "id": "j010",
+    "title": "Full Stack Developer Intern",
+    "company": "Craftbase",
+    "location": "Remote",
+    "tags": ["fastapi", "react", "fullstack", "postgresql"],
+    "description": "Ship end-to-end features across a FastAPI backend and React frontend for a small SaaS product. Own features from database schema to UI."
+  },
+  {
+    "id": "j011",
+    "title": "Conversational AI Engineer",
+    "company": "Dialed",
+    "location": "Remote",
+    "tags": ["llm", "agents", "tool-use", "python"],
+    "description": "Design multi-turn conversational agents with tool-calling and long-term memory. Experience with structured outputs and function calling in LLM APIs is required."
+  },
+  {
+    "id": "j012",
+    "title": "DevOps Intern",
+    "company": "ShipRight",
+    "location": "Pune",
+    "tags": ["docker", "aws", "ci-cd", "devops"],
+    "description": "Maintain CI/CD pipelines and AWS infrastructure for a growing engineering team. Docker and basic scripting experience expected."
+  },
+  {
+    "id": "j013",
+    "title": "Search & Ranking Intern",
+    "company": "Marketlane",
+    "location": "Remote",
+    "tags": ["search", "ranking", "embeddings", "python"],
+    "description": "Improve semantic search relevance over a catalog of millions of listings. Build and evaluate embedding-based retrieval and learning-to-rank models."
+  },
+  {
+    "id": "j014",
+    "title": "Product Analyst Intern",
+    "company": "Numra",
+    "location": "Mumbai",
+    "tags": ["sql", "analytics", "excel"],
+    "description": "Analyze product usage data and build dashboards for the growth team. Strong SQL and basic statistics expected. No coding beyond SQL required."
+  },
+  {
+    "id": "j015",
+    "title": "AI Agent Engineer",
+    "company": "Pathfindr",
+    "location": "Bengaluru / Remote",
+    "tags": ["llm", "agents", "rag", "evals"],
+    "description": "Build autonomous agents with tool use and persistent memory for a career-guidance product. Build RAG pipelines over job and resume data, and the evaluation harness to track agent quality over time."
+  },
+  {
+    "id": "j016",
+    "title": "Backend Engineer (Payments)",
+    "company": "Settl",
+    "location": "Remote",
+    "tags": ["python", "fastapi", "payments", "backend"],
+    "description": "Build reconciliation and settlement services in FastAPI and PostgreSQL. Experience with financial data and webhook processing is a strong plus."
+  },
+  {
+    "id": "j017",
+    "title": "Computer Vision Intern",
+    "company": "Opticue",
+    "location": "Hyderabad",
+    "tags": ["cv", "ml", "pytorch"],
+    "description": "Work on object detection models for a retail analytics product. PyTorch experience and familiarity with model training pipelines required."
+  },
+  {
+    "id": "j018",
+    "title": "Growth Engineering Intern",
+    "company": "Loopkit",
+    "location": "Remote",
+    "tags": ["python", "automation", "backend"],
+    "description": "Build internal automation tools and lightweight backend services supporting the growth team. General Python scripting ability expected."
+  },
+  {
+    "id": "j019",
+    "title": "Recommendation Systems Intern",
+    "company": "Curately",
+    "location": "Remote",
+    "tags": ["recommendation", "ml", "embeddings", "python"],
+    "description": "Build and evaluate recommendation models that personalize content for users based on embeddings and interaction history."
+  },
+  {
+    "id": "j020",
+    "title": "Site Reliability Engineering Intern",
+    "company": "Uptime Labs",
+    "location": "Pune",
+    "tags": ["kubernetes", "sre", "devops", "monitoring"],
+    "description": "Improve monitoring, alerting and reliability of production Kubernetes clusters. Docker, Linux and basic networking knowledge expected."
+  }
+]
